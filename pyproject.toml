@@ -26,6 +26,12 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/ltchaotic23/llm-pii-airgap"
+Issues = "https://github.com/ltchaotic23/llm-pii-airgap/issues"
+Changelog = "https://github.com/ltchaotic23/llm-pii-airgap/blob/main/CHANGELOG.md"
+Security = "https://github.com/ltchaotic23/llm-pii-airgap/blob/main/SECURITY.md"
+
 [project.scripts]
 llm-pii-airgap = "llm_pii_airgap.cli:main"
 

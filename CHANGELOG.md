@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Packaging
+- The package metadata links to the repository, issue tracker, changelog and security
+  policy, so `pip show` and package indexes can point people to them.
+
 ### Tests
 - The timing tests grow each input past the size where the processor's cache makes the
   smaller run look faster, so linear code no longer occasionally fails on shared CI machines.
