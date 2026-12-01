@@ -46,6 +46,13 @@ class TestWheel(unittest.TestCase):
         self.assertEqual(metadata["Version"], __version__)
         self.assertEqual(metadata["Requires-Python"], ">=3.11")
         self.assertIsNone(metadata["Requires-Dist"])
+        repo = "https://github.com/ltchaotic23/llm-pii-airgap"
+        self.assertEqual(metadata.get_all("Project-URL"), [
+            f"Homepage, {repo}",
+            f"Issues, {repo}/issues",
+            f"Changelog, {repo}/blob/main/CHANGELOG.md",
+            f"Security, {repo}/blob/main/SECURITY.md",
+        ])
         entry_points = self.wheel.read(f"llm_pii_airgap-{__version__}.dist-info/entry_points.txt").decode("utf-8")
         self.assertIn("llm-pii-airgap = llm_pii_airgap.cli:main", entry_points)
 
